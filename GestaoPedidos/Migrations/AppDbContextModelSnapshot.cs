@@ -60,7 +60,7 @@ namespace GestaoPedidos.Migrations
                     b.HasIndex("Email")
                         .IsUnique();
 
-                    b.ToTable("Clientes");
+                    b.ToTable("Pessoas");
                 });
 
             modelBuilder.Entity("GestaoPedidos.Domain.Entities.MensagemWhatsApp", b =>

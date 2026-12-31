@@ -1,4 +1,6 @@
 
+using GestaoPedidos.Domain.Enum;
+
 namespace GestaoPedidos.Application.DTO.Pedidos
 {
     public class PedidoResponseDTO
@@ -9,6 +11,7 @@ namespace GestaoPedidos.Application.DTO.Pedidos
         public int UsuarioId { get; set; }
         public string UsuarioNome { get; set; } = string.Empty;
         public string Status { get; set; } = string.Empty;
+        public TipoMovimentacao TipoMovimentacao { get; set; }
         public DateTime DataCadastro { get; set; }
         public decimal ValorTotal { get; set; }
 

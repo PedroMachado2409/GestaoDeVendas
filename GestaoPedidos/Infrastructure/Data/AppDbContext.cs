@@ -29,6 +29,8 @@ namespace GestaoPedidos.Infrastructure.Data
 
             modelBuilder.Entity<Cliente>(entity =>
             {
+                entity.ToTable("Pessoas");
+
                 entity.Property(c => c.Nome)
                     .HasMaxLength(120);
 

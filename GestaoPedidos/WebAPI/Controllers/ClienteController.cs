@@ -9,6 +9,7 @@ namespace GestaoPedidos.WebAPI.Controllers
     [ApiController]
     [Authorize(Roles = "Admin,Vendedor")]
     [Route("api/[controller]")]
+    [Route("api/Pessoas")]
     public class ClienteController : ControllerBase
     {
         private readonly ListarClientesUseCase _listarClientes;

@@ -244,7 +244,6 @@ else
     app.UseHsts();
 }
 
-app.UseHttpsRedirection();
 app.UseCors("Frontend");
 app.UseRateLimiter();
 app.UseAuthentication();
