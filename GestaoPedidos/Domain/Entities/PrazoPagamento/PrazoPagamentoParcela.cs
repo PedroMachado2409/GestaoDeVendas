@@ -4,7 +4,7 @@ namespace GestaoPedidos.Domain.Entities.PrazoPagamento
     {
         public int Id { get; set; }
         public int Numero { get; set; }
-        public int Dias {  get; set; }
+        public int Dias { get; set; }
         public decimal Percentual { get; set; }
         public int PrazoPagamentoId { get; set; }
 

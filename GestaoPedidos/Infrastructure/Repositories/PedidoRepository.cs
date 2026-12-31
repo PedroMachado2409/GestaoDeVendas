@@ -14,7 +14,7 @@ namespace GestaoPedidos.Infrastructure.Repositories
             _context = context;
         }
 
-        public async Task <List<Pedido>> Listar()
+        public async Task<List<Pedido>> Listar()
         {
             var pedidos = await _context.Pedidos
                 .Include(p => p.Itens)

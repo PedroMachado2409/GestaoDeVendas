@@ -1,4 +1,4 @@
-﻿using GestaoPedidos.Domain.Entities;
+using GestaoPedidos.Domain.Entities;
 using GestaoPedidos.Domain.Entities.Pedidos;
 using Microsoft.EntityFrameworkCore;
 

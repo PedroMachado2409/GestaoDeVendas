@@ -38,3 +38,6 @@ Thumbs.db
 /tmp/tests-performance/
 
 /tmp/local-archive/
+
+# Configuração local de desenvolvimento
+/GestaoPedidos/appsettings.Development.json

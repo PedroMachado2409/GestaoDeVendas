@@ -11,13 +11,13 @@ namespace GestaoPedidos.Application.UseCases.Pedidos.Queries
         private readonly IPedidoRepository _pedidoRepository;
         private readonly IMapper _mapper;
 
-        public ListarPedidosUseCase (IPedidoRepository pedidoRepository, IMapper mapper)
+        public ListarPedidosUseCase(IPedidoRepository pedidoRepository, IMapper mapper)
         {
             _pedidoRepository = pedidoRepository;
             _mapper = mapper;
         }
 
-        public async Task <List<PedidoResponseDTO>> Executar()
+        public async Task<List<PedidoResponseDTO>> Executar()
         {
             var pedidos = await _pedidoRepository.Listar();
             if (pedidos == null)

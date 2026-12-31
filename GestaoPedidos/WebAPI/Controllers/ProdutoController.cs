@@ -83,7 +83,7 @@ namespace GestaoPedidos.WebAPI.Controllers
         }
 
         [HttpPost("{id:int}/ajustarEstoque")]
-        [Authorize(Roles ="Admin")]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> AjustarEstoque(int id, [FromBody] AjusteEstoqueProdutoDTO dto)
         {
             dto.Id = id;

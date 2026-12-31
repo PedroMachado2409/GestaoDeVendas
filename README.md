@@ -20,7 +20,7 @@ API REST para gestão de clientes, produtos, usuários e pedidos, construída co
 
 ## Pré-requisitos
 
-- .NET SDK 10.0.100 ou patch mais recente da linha 10.0.1xx.
+- .NET SDK 8.0.414 ou patch mais recente da linha 8.0.
 - PostgreSQL.
 
 ## Configuração
@@ -33,6 +33,10 @@ dotnet user-secrets init --project GestaoPedidos/GestaoPedidos.csproj
 dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Host=localhost;Database=gestao_pedidos;Username=postgres;Password=SUA_SENHA" --project GestaoPedidos/GestaoPedidos.csproj
 dotnet user-secrets set "Jwt:Key" "UMA_CHAVE_ALEATORIA_COM_PELO_MENOS_32_CARACTERES" --project GestaoPedidos/GestaoPedidos.csproj
 ```
+
+O arquivo `GestaoPedidos/appsettings.Development.json` é local e ignorado pelo
+Git. Em um clone novo, use os comandos acima para configurar o banco e a chave
+JWT sem gravar credenciais no repositório.
 
 Em produção, configure também `Jwt:Issuer`, `Jwt:Audience` e as origens
 permitidas em `Cors:AllowedOrigins`.

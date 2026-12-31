@@ -69,18 +69,18 @@ namespace GestaoPedidos.Domain.Entities
 
         public void AjusteEstoque(int quantidade)
         {
-            if(quantidade == 0)
+            if (quantidade == 0)
             {
                 throw new BadRequestException(ProdutoExceptions.Produto_AjusteNaoPodeSerZero);
             }
-            if(quantidade + Estoque < 0)
+            if (quantidade + Estoque < 0)
             {
                 throw new BadRequestException(ProdutoExceptions.Produto_EstoqueNaoPodeSerNegativo);
             }
 
             Estoque += quantidade;
             AtualizarVersao();
-            
+
         }
 
         public void LiberarReserva(int quantidade)

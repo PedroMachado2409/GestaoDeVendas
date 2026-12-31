@@ -9,6 +9,6 @@ namespace GestaoPedidos.Domain.Abstractions
 
         Task<Pedido?> ObterPorId(int id);
         Task Atualizar(Pedido pedido);
-        
+
     }
 }

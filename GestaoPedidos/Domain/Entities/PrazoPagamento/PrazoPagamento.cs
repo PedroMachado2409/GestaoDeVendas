@@ -17,7 +17,7 @@ namespace GestaoPedidos.Domain.Entities.PrazoPagamento
         public PrazoPagamento(string nome, IEnumerable<(int Dias, decimal Percentual)> parcelas)
         {
             Nome = nome.Trim();
-           
+
         }
 
         public void DefinirParcelas(IEnumerable<(int Dias, decimal Percentual)> parcelas)
@@ -60,7 +60,7 @@ namespace GestaoPedidos.Domain.Entities.PrazoPagamento
             }
 
             AtualizarVersao();
-     
+
         }
         public void Ativar()
         {
