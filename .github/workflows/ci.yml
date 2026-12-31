@@ -49,6 +49,7 @@ jobs:
         working-directory: GestaoPedidos
         run: >
           dotnet ef migrations has-pending-model-changes
+          --configuration Release
           --project GestaoPedidos.csproj
           --startup-project GestaoPedidos.csproj
           --no-build
