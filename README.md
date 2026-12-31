@@ -15,8 +15,6 @@ API REST para gestão de clientes, produtos, usuários e pedidos, construída co
 - Índices únicos, foreign keys e check constraints no PostgreSQL.
 - Erros no padrão `application/problem+json`, incluindo `traceId`.
 - Rate limit nos endpoints de cadastro e autenticação.
-- Webhook do WhatsApp com registro idempotente das mensagens recebidas
-  (sem autenticação — projeto de estudo).
 
 ## Pré-requisitos
 
@@ -40,23 +38,6 @@ JWT sem gravar credenciais no repositório.
 
 Em produção, configure também `Jwt:Issuer`, `Jwt:Audience` e as origens
 permitidas em `Cors:AllowedOrigins`.
-
-## Webhook do WhatsApp
-
-> **Sem proteção.** Este é um projeto de estudo e não vai para produção. O
-> webhook não confere a assinatura `X-Hub-Signature-256` nem o
-> `hub.verify_token`: qualquer pessoa que conheça a URL consegue registrar
-> mensagens. Não exponha a API publicamente assim.
-
-`POST /api/whatsapp/webhook` recebe as notificações de mensagem e não exige
-nenhuma configuração.
-
-`GET /api/whatsapp/webhook` responde à verificação inicial da Meta, devolvendo
-`hub.challenge` em texto puro sempre que `hub.mode` for `subscribe`.
-
-Mensagens já registradas são ignoradas em vez de gerar erro: a Meta reentrega
-a notificação enquanto não receber `200`, e devolver conflito faria a
-reentrega se repetir indefinidamente.
 
 ## Banco de dados
 
