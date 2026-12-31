@@ -26,6 +26,7 @@ namespace GestaoPedidosTests.Application.UseCases.Pedidos.Commands
         {
             _pedidoRepository = new Mock<IPedidoRepository>();
             _produtoRepository = new Mock<IProdutoRepository>();
+            _movimentacaoEstoqueRepository = new Mock<IMovimentacaoEstoqueRepository>();
             _unitOfWork = new Mock<IUnitOfWork>();
             _unitOfWork
                 .Setup(x => x.ExecutarEmTransacao(
