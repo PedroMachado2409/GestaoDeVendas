@@ -29,3 +29,10 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+
+# Conteúdo removido do controle de versão
+/frontend/
+/tests/performance/
+/output/pdf/
+/tmp/frontend/
+/tmp/tests-performance/
